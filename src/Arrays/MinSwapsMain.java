@@ -75,6 +75,7 @@ class Solution67 {
 
 public class MinSwapsMain {
 
+    static int i;
     public static void main(String[] args) {
 
         Solution67 s67 = new Solution67();
